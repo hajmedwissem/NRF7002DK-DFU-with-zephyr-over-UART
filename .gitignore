@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+build_*/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.uf2
+
+# West / Zephyr generated
+.west/
+zephyr/
+modules/
+bootloader/
+nrf/
+nrfxlib/
+*.cache
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
